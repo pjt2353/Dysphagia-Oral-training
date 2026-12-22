@@ -29,13 +29,13 @@ export const APP = {
 
 export const EXERCISES = [
   {
-    name: "입 크게 벌리기",
-    guide: "아~ 하고 크게 벌리세요",
-    key: "jawOpen",
+    name: "볼 부풀리기",
+    guide: "볼에 바람을 넣어 부풀리세요",
+    key: "cheekPuff",
     target: 0.5,
     relax: 0.25,
-    holdSec: 3,
-    reps: 5,
+    holdSec: 5,
+    reps: 3,
   },
   {
     name: "미소 짓기",
@@ -43,17 +43,17 @@ export const EXERCISES = [
     key: ["mouthSmileLeft", "mouthSmileRight"],
     target: 0.5,
     relax: 0.2,
-    holdSec: 3,
-    reps: 5,
+    holdSec: 5,
+    reps: 3,
   },
   {
-    name: "입술 오므리기",
-    guide: "뽀뽀하듯 '우' 하세요",
-    key: "mouthPucker",
+    name: "입 크게 벌리기",
+    guide: "아~ 하고 크게 벌리세요",
+    key: "jawOpen",
     target: 0.6,
     relax: 0.3,
-    holdSec: 3,
-    reps: 5,
+    holdSec: 5,
+    reps: 3,
   },
 ];
 
