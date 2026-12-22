@@ -6,7 +6,7 @@
 
 // ---------- 1. 앱 전체 설정 (기획서 1번 앱 이름, 6번 피드백) ----------
 export const APP = {
-  title: "박준태 치료사의 구강안면운동 코치",   // 앱 이름 (실명 대신 이니셜·별명 권장)
+  title: "박준태 작업치료사의 구강안면운동",   // 앱 이름 (실명 대신 이니셜·별명 권장)
   fontSize: 28,                              // 기본 글자 크기(px). 기획서의 '글자 크기'
   successText: "성공",                        // 1회 성공했을 때 크게 뜨는 문구
   almostText: "우리 다시 한번 도전해봐요",       // 목표에 닿았다가 유지 시간 전에 내려갔을 때
@@ -51,6 +51,15 @@ export const EXERCISES = [
     name: "볼 부풀리기",
     guide: "볼에 바람을 넣어 부풀리세요",
     key: "cheekPuff",
+    target: 0.5,
+    relax: 0.2,
+    holdSec: 10,
+    reps: 3,
+  },
+  {
+    name: "눈썹 올리기",
+    guide: "놀란 표정처럼 눈썹을 올리세요",
+    key: ["eyeBlinkLeft", "eyeBlinkRight"],   // 환측만: 환측 이름 하나만 남기세요
     target: 0.5,
     relax: 0.2,
     holdSec: 10,
