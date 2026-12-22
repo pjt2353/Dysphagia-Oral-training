@@ -56,15 +56,6 @@ export const EXERCISES = [
     holdSec: 10,
     reps: 3,
   },
-  {
-    name: "눈썹 올리기",
-    guide: "놀란 표정처럼 눈썹을 올리세요",
-    key: ["eyeBlinkLeft", "eyeBlinkRight"],   // 환측만: 환측 이름 하나만 남기세요
-    target: 0.5,
-    relax: 0.2,
-    holdSec: 10,
-    reps: 3,
-  },
 ];
 
 // ---------- 참고: 운동 메뉴와 표정 수치 이름 ----------
