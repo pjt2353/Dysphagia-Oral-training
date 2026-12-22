@@ -35,8 +35,8 @@ export const EXERCISES = [
     key: ["mouthSmileLeft", "mouthSmileRight"],   // 환측만: 환측 이름 하나만 남기세요
     target: 0.5,
     relax: 0.2,
-    holdSec: 40,
-    reps: 5,
+    holdSec: 10,
+    reps: 3,
   },
   {
     name: "입술 오므리기",
@@ -44,8 +44,8 @@ export const EXERCISES = [
     key: "mouthPucker",
     target: 0.6,
     relax: 0.3,
-    holdSec: 40,
-    reps: 5,
+    holdSec: 10,
+    reps: 3,
   },
   {
     name: "볼 부풀리기",
@@ -53,8 +53,8 @@ export const EXERCISES = [
     key: "cheekPuff",
     target: 0.5,
     relax: 0.2,
-    holdSec: 40,
-    reps: 5,
+    holdSec: 10,
+    reps: 3,
   },
 ];
 
