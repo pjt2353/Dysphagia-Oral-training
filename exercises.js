@@ -6,13 +6,13 @@
 
 // ---------- 1. 앱 전체 설정 (기획서 1번 앱 이름, 6번 피드백) ----------
 export const APP = {
-  title: "박준태 작업치료사의 구강안면운동",   // 앱 이름 (실명 대신 이니셜·별명 권장)
+  title: "박준태 작업치료사의 구강안면운동 코치",   // 앱 이름 (실명 대신 이니셜·별명 권장)
   fontSize: 28,                              // 기본 글자 크기(px). 기획서의 '글자 크기'
-  successText: "성공",                        // 1회 성공했을 때 크게 뜨는 문구
-  almostText: "우리 다시 한번 도전해봐요",       // 목표에 닿았다가 유지 시간 전에 내려갔을 때
+  successText: "잘하셨어요!",                 // 1회 성공했을 때 크게 뜨는 문구
+  almostText: "조금만 더 버텨 보세요",          // 목표에 닿았다가 유지 시간 전에 내려갔을 때
   successSound: true,                        // 성공할 때 소리 (true: 켬, false: 끔)
-  successColor: "#1E5BB8",                   // 성공할 때 화면 테두리 색 (파란색)
-  encourage: "시도를 했다는 것은 우리가 몸을 회복하기 위한 도전입니다. 못해도 괜찮아요.",  // 결과 화면의 격려 문구
+  successColor: "#1E7B45",                   // 성공할 때 화면 테두리 색
+  encourage: "오늘도 해내셨어요",              // 결과 화면의 격려 문구
 };
 
 // ---------- 2. 운동 목록 (기획서 4번 운동 3가지와 성공 기준) ----------
@@ -28,15 +28,23 @@ export const APP = {
 //  ※ 숫자는 폰 화면 아래 '목표치 조절'에서 먼저 바꿔 보고, 정한 값만 여기에 적습니다.
 
 export const EXERCISES = [
-  //  ※ target은 3단계에서 '내 최대값 × 0.7(목표 강도 70%)'로 계산해 바꿔 적습니다.
+  {
+    name: "입 크게 벌리기",
+    guide: "아~ 하고 크게 벌리세요",
+    key: "jawOpen",
+    target: 0.5,
+    relax: 0.25,
+    holdSec: 3,
+    reps: 5,
+  },
   {
     name: "미소 짓기",
     guide: "입꼬리를 올려 웃어 보세요",
-    key: ["mouthSmileLeft", "mouthSmileRight"],   // 환측만: 환측 이름 하나만 남기세요
+    key: ["mouthSmileLeft", "mouthSmileRight"],
     target: 0.5,
     relax: 0.2,
-    holdSec: 10,
-    reps: 3,
+    holdSec: 3,
+    reps: 5,
   },
   {
     name: "입술 오므리기",
@@ -44,17 +52,8 @@ export const EXERCISES = [
     key: "mouthPucker",
     target: 0.6,
     relax: 0.3,
-    holdSec: 10,
-    reps: 3,
-  },
-  {
-    name: "볼 부풀리기",
-    guide: "볼에 바람을 넣어 부풀리세요",
-    key: "cheekPuff",
-    target: 0.5,
-    relax: 0.2,
-    holdSec: 10,
-    reps: 3,
+    holdSec: 3,
+    reps: 5,
   },
 ];
 
